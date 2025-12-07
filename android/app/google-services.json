@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875913405807",
+    "project_id": "auth-b8869",
+    "storage_bucket": "auth-b8869.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875913405807:android:ef65352bb25ebf4965f49a",
+        "android_client_info": {
+          "package_name": "com.example.google_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl_ziRQN1iSPXfzHepOmQk8Q3i-nP-_cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
